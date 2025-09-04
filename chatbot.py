@@ -84,7 +84,7 @@ class NeuroBot:
         
         welcome_msg = """
         ╔══════════════════════════════════════════════════════╗
-        ║                    🧠 NeuroBot Lite                   ║
+        ║                     NeuroBot Lite                    ║
         ║                                                      ║
         ║          Your AI companion for emotional wellness    ║
         ║          Focus • Stress Relief • Mental Clarity      ║
