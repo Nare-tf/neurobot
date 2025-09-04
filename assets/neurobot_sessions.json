@@ -1,0 +1,18 @@
+[
+  {
+    "session_id": "2025-09-04T16:13:39.571215",
+    "duration": 224.829417,
+    "conversation_length": 12,
+    "moods_detected": [
+      "bored"
+    ],
+    "timestamp": "2025-09-04T16:17:24.400648"
+  },
+  {
+    "session_id": "2025-09-04T16:17:32.529933",
+    "duration": 186.488074,
+    "conversation_length": 0,
+    "moods_detected": [],
+    "timestamp": "2025-09-04T16:20:39.018020"
+  }
+]
